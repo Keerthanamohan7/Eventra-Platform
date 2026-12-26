@@ -1,0 +1,59 @@
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Databases & SQL dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sql
+*.sql.gz
+*.dump
+
+# Backups & duplicate copies
+backups/
+*.bak
+*.orig
+* - Copy.*
+
+# Keys & certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Uploaded user files (keep folder via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+
+# IDEs & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
